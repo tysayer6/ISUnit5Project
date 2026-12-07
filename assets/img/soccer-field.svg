@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated soccer field</title>
+  <desc id="desc">A green soccer field with white markings and a soccer ball near the center circle.</desc>
+  <defs>
+    <linearGradient id="grass" x2="0" y2="1"><stop stop-color="#4d8c60"/><stop offset="1" stop-color="#226343"/></linearGradient>
+    <pattern id="stripes" width="180" height="600" patternUnits="userSpaceOnUse"><rect width="90" height="600" fill="#ffffff" opacity=".055"/></pattern>
+    <radialGradient id="ball"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce6d9"/></radialGradient>
+  </defs>
+  <rect width="1000" height="600" fill="url(#grass)"/><rect width="1000" height="600" fill="url(#stripes)"/>
+  <g fill="none" stroke="#f2f5ec" stroke-width="5" opacity=".92">
+    <rect x="32" y="32" width="936" height="536"/><path d="M500 32v536"/><circle cx="500" cy="300" r="95"/>
+    <rect x="32" y="145" width="145" height="310"/><rect x="32" y="220" width="58" height="160"/>
+    <rect x="823" y="145" width="145" height="310"/><rect x="910" y="220" width="58" height="160"/>
+    <path d="M177 240a80 80 0 0 1 0 120M823 240a80 80 0 0 0 0 120"/>
+  </g>
+  <g transform="translate(575 332)"><circle r="32" fill="url(#ball)" stroke="#18372e" stroke-width="3"/><path d="m0-14 13 9-5 15H-8l-5-15zm-13-6-13 2-6 13m45-15 13 2 6 13m-35 34-3 13m20-13 3 13" fill="#263a32" stroke="#263a32" stroke-width="4" stroke-linejoin="round"/></g>
+</svg>
